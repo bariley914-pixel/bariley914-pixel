@@ -1,5 +1,7 @@
 # Brock Riley (`bariley914-pixel`)
 
+Building offline-first Linux/Rust tools, embedded hardware hacks, industrial OT utilities, and free community web apps.
+
 ### Featured Live Web Apps
 - **[Cuaderno de Estudio HiSET en Español](https://guia-hiset-espanol-5aa8d.web.app)** — Free, offline-ready Spanish HiSET study guide (43 lessons, 285 timed practice questions, 7 science diagrams, and an interactive Spanish Essay Coach — no account required). ([Repo](https://github.com/bariley914-pixel/guia-hiset-espanol))
 - **[Corvette 3D Racer](https://bariley914-pixel.github.io/corvette-3d-racer/)** — Browser-based 3D driving, drifting, rock-crawling, stunt, and 6-DoF flight sandbox (36 vehicles, 19 maps, 120 Hz physics, Xbox gamepad + keyboard). ([Repo](https://github.com/bariley914-pixel/corvette-3d-racer))
